@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proxyforge"
+version = "0.1.0"
+description = "Fetch public proxies, validate them with real requests, and save the working ones sorted by latency."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "EityQ" }]
+
+[project.scripts]
+proxyforge = "proxyforge.cli:main"
+
+[tool.setuptools]
+packages = ["proxyforge"]
